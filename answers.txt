@@ -1,0 +1,7 @@
+Q1: One attempt is fine for this lab because we want to detect failures quickly. In production, multiple attempts help prevent false alerts caused by temporary network issues.
+
+Q2: The target web server was stopped. Both services depended on it, showing that one failure can trigger multiple related alerts.
+
+Q3: Active checks test whether a service is working at that moment. Log shipping collects events for analysis. Nagios detects outages, while Elasticsearch helps identify repeated HTTP errors.
+
+Q4: I would choose Splunk in a large enterprise because it can collect, search and analyze logs from many different systems in one centralized platform.
